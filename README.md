@@ -397,24 +397,3 @@ Marked pain points on a 3D avatar during live calls so patients could point to w
 <img src="images/FamilyDoc/fm4.png" alt="Screenshot 4" style="width: 23%; margin-bottom: 10px; border: 1px solid #ccc; border-radius: 5px; transition: transform 0.3s ease; transform: scale(1); object-fit: cover;">
 </div>
 </div>
-
----
-
-## Practice & Open Source
-
-Client work above is closed-source by nature. These are personal builds you can actually open and read the code for.
-
-### [E-Com](https://github.com/ArslaniOS/E_Com.git)
-A demo e-commerce app built to show coding ability, architecture, and clean MVVM structure: reusable components, SOLID principles, full iPhone/iPad responsiveness — built in 5 days.
-<span style="vertical-align: middle;">![Swift](https://img.shields.io/badge/Swift-FA7343?logo=swift&logoColor=white%22%20alt=%22Swift%20Badge%22)</span>
-<span style="vertical-align: middle;">![Swift UIKit](https://img.shields.io/badge/Swift_UIKit-FA7343?logo=swift&logoColor=white)</span>
-<span style="vertical-align: middle;">![MVVM](https://img.shields.io/badge/MVVM-4A90E2?logo=swift&logoColor=white)</span>
-<span style="vertical-align: middle;">![Xcode](https://img.shields.io/badge/Xcode-007AFF?logo=xcode&logoColor=white)</span>
-
-### [Code2.0](https://github.com/ArslaniOS/Code2.0.git)
-A movie-browsing app fetching and displaying data in a dynamic grid, with favorites and offline support via Realm. Modular, MVVM-based codebase.
-<span style="vertical-align: middle;">![Realm](https://img.shields.io/badge/Realm-007AFF?logo=apple&logoColor=white)</span>
-<span style="vertical-align: middle;">![Alamofire](https://img.shields.io/badge/Alamofire-0082C7?logo=swift&logoColor=white)</span>
-<span style="vertical-align: middle;">![SwiftUI](https://img.shields.io/badge/SwiftUI-FF4C00?logo=apple&logoColor=white)</span>
-<span style="vertical-align: middle;">![MVVM](https://img.shields.io/badge/MVVM-4A90E2?logo=swift&logoColor=white)</span>
-
