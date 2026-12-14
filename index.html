@@ -1,0 +1,349 @@
+---
+layout: null
+permalink: /
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arslan Nadeem — iOS Developer</title>
+<meta name="description" content="Arslan Nadeem — native iOS engineer (Swift, SwiftUI, UIKit). 10+ apps live on the App Store across healthcare, e-commerce, on-demand services, payments and secure messaging.">
+<meta property="og:title" content="Arslan Nadeem — iOS Developer">
+<meta property="og:description" content="Native iOS engineer · Swift, SwiftUI, UIKit · 10+ apps live on the App Store">
+<meta property="og:image" content="images/assets/img.jpeg">
+<meta name="theme-color" content="#0a0b10">
+<link rel="icon" href="images/assets/img.jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0b10;--bg2:#11131b;--card:#141724;--line:#232738;--text:#e9ebf2;--muted:#9097ab;--acc:#ff7a45;--acc2:#7c6cff;--ok:#34d399;--r:18px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.glow{position:fixed;inset:-20% -10% auto auto;width:720px;height:720px;background:radial-gradient(circle,rgba(124,108,255,.18),transparent 60%);pointer-events:none;z-index:0}
+.glow.b{inset:auto auto -25% -15%;background:radial-gradient(circle,rgba(255,122,69,.14),transparent 60%)}
+main,header,footer{position:relative;z-index:1}
+/* nav */
+nav.top{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);background:rgba(10,11,16,.72);border-bottom:1px solid transparent;transition:border-color .3s}
+nav.top.scrolled{border-color:var(--line)}
+nav.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{font-weight:800;letter-spacing:-.02em} .brand span{color:var(--acc)}
+.nav-links{display:flex;gap:28px;font-size:14px;color:var(--muted)} .nav-links a:hover{color:var(--text)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:999px;font-weight:600;font-size:14px;transition:transform .2s,box-shadow .2s,background .2s}
+.btn.primary{background:linear-gradient(135deg,var(--acc),#ff5e7e);color:#fff;box-shadow:0 8px 30px -8px rgba(255,122,69,.6)}
+.btn.primary:hover{transform:translateY(-2px);box-shadow:0 12px 34px -8px rgba(255,122,69,.8)}
+.btn.ghost{border:1px solid var(--line);background:rgba(255,255,255,.03)} .btn.ghost:hover{background:rgba(255,255,255,.08)}
+/* hero */
+.hero{padding:96px 0 72px;display:grid;grid-template-columns:1.4fr .8fr;gap:56px;align-items:center}
+.eyebrow{font-family:'JetBrains Mono',monospace;font-size:13px;color:var(--acc);display:inline-flex;align-items:center;gap:10px;padding:6px 14px;border:1px solid rgba(255,122,69,.3);border-radius:999px;background:rgba(255,122,69,.07)}
+.eyebrow .dot{background:var(--ok)}
+h1{font-size:clamp(40px,6.4vw,72px);line-height:1.04;letter-spacing:-.04em;font-weight:800;margin:22px 0 20px}
+.grad{background:linear-gradient(120deg,var(--acc) 0%,#ff5e7e 45%,var(--acc2) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:18px;color:var(--muted);max-width:580px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.photo{position:relative;justify-self:center}
+.photo img{width:300px;height:300px;border-radius:32px;object-fit:cover;position:relative;z-index:1;border:1px solid var(--line)}
+.photo::before{content:"";position:absolute;inset:-14px;border-radius:40px;background:conic-gradient(from 180deg,var(--acc),var(--acc2),#ff5e7e,var(--acc));filter:blur(28px);opacity:.45;animation:spin 10s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.badge-float{position:absolute;z-index:2;background:rgba(20,23,36,.92);border:1px solid var(--line);border-radius:14px;padding:10px 14px;font-size:13px;font-weight:600;backdrop-filter:blur(8px);box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.badge-float.a{left:-36px;bottom:34px} .badge-float.b{right:-28px;top:28px}
+.badge-float small{display:block;color:var(--muted);font-weight:500;font-size:11px}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:var(--r);background:var(--bg2);overflow:hidden}
+.stat{padding:26px 24px;border-right:1px solid var(--line)} .stat:last-child{border-right:0}
+.stat b{display:block;font-size:34px;font-weight:800;letter-spacing:-.03em} .stat span{color:var(--muted);font-size:14px}
+/* sections */
+section{padding:96px 0 0}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:40px;flex-wrap:wrap}
+.kicker{font-family:'JetBrains Mono',monospace;font-size:13px;color:var(--acc);margin-bottom:10px}
+h2{font-size:clamp(30px,4vw,44px);letter-spacing:-.03em;line-height:1.1}
+.sec-head p{color:var(--muted);max-width:420px}
+.muted{color:var(--muted);font-size:14px}
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.skill-group{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.skill-group h4{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:14px;font-weight:600}
+.chip{display:inline-block;font-size:12px;font-weight:500;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.05);border:1px solid var(--line);margin:0 6px 6px 0;color:#c9cdda}
+.chip.lg{font-size:13px;padding:6px 12px}
+/* projects */
+.quick{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:32px}
+.quick a{font-size:13px;padding:7px 14px;border-radius:999px;border:1px solid var(--line);color:var(--muted);transition:.2s}
+.quick a:hover{color:var(--text);border-color:var(--acc)}
+.project{background:linear-gradient(180deg,var(--card),var(--bg2));border:1px solid var(--line);border-radius:24px;padding:36px;margin-bottom:24px;transition:border-color .3s,transform .3s}
+.project:hover{border-color:#33384f}
+.p-head{display:grid;grid-template-columns:auto 1fr auto;gap:22px;align-items:start}
+.p-num{font-family:'JetBrains Mono',monospace;font-size:14px;color:var(--acc);padding-top:6px}
+.p-meta{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:4px}
+.tag{font-size:12px;font-weight:600;color:var(--acc2);background:rgba(124,108,255,.12);padding:3px 10px;border-radius:999px}
+.co{font-size:13px;color:var(--muted)}
+h3{font-size:clamp(24px,3vw,32px);letter-spacing:-.025em;line-height:1.2}
+.status{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted);margin-top:6px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px rgba(52,211,153,.15);display:inline-block}
+.p-links{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.store{font-size:13px;font-weight:600;padding:8px 14px;border-radius:999px;border:1px solid var(--line);white-space:nowrap;transition:.2s}
+.store:hover{background:var(--text);color:var(--bg)}
+.summary{font-size:17px;margin:22px 0 14px;max-width:780px}
+.points{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px 28px;margin-bottom:18px}
+.points li{position:relative;padding-left:20px;color:#c4c8d6;font-size:15px}
+.points li::before{content:"";position:absolute;left:0;top:10px;width:8px;height:8px;border-radius:2px;background:linear-gradient(135deg,var(--acc),var(--acc2))}
+.shots{max-width:100%;min-width:0;display:flex;gap:14px;overflow-x:auto;margin-top:22px;padding-bottom:8px;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:#2c3145 transparent}
+.shot{flex:0 0 auto;border:0;background:none;cursor:zoom-in;scroll-snap-align:start;border-radius:16px;overflow:hidden;transition:transform .3s}
+.shot:hover{transform:translateY(-4px)}
+.shots .shot img{height:380px;width:auto;display:block;border-radius:16px;border:1px solid var(--line)}
+.shots.wide .shot img{height:300px}
+/* star */
+.suite{background:var(--bg2);border:1px solid var(--line);border-radius:24px;padding:36px;margin-bottom:24px}
+.suite>p{color:var(--muted);max-width:720px;margin:8px 0 26px}
+.sub-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.sub{min-width:0;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;display:flex;flex-direction:column}
+.sub-head{display:flex;justify-content:space-between;gap:10px;align-items:start;margin-bottom:10px}
+.sub h4{font-size:18px;letter-spacing:-.01em} .sub p{font-size:14px;color:#c4c8d6;margin-bottom:12px;flex:1}
+.sub .shots .shot img{height:240px}
+/* other */
+.minis{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.mini{min-width:0;display:grid;grid-template-columns:120px 1fr;gap:18px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px}
+.mini-img img{width:120px;height:200px;object-fit:cover;object-position:top;border-radius:12px;border:1px solid var(--line);display:block}
+.mini h4{font-size:18px} .mini h4 a:hover{color:var(--acc)}
+.mini p{font-size:14px;color:#c4c8d6;margin:8px 0 10px}
+/* contact */
+.contact{margin:96px 0 0;border-radius:28px;padding:64px 40px;text-align:center;background:radial-gradient(120% 140% at 50% 0%,rgba(124,108,255,.25),transparent 60%),var(--bg2);border:1px solid var(--line)}
+.contact h2{margin-bottom:14px} .contact p{color:var(--muted);max-width:520px;margin:0 auto 30px}
+.contact .cta{justify-content:center}
+footer{padding:40px 0;color:var(--muted);font-size:13px;text-align:center}
+/* lightbox */
+.lb{position:fixed;inset:0;background:rgba(5,6,10,.92);display:none;align-items:center;justify-content:center;z-index:50;padding:30px;cursor:zoom-out}
+.lb.on{display:flex} .lb img{max-width:100%;max-height:90vh;border-radius:16px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+/* reveal */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.photo::before{animation:none}html{scroll-behavior:auto}}
+@media (max-width:900px){
+.hero{grid-template-columns:1fr;padding-top:56px;gap:40px} .photo{order:-1;justify-self:start} .photo img{width:180px;height:180px;border-radius:24px}
+.badge-float{display:none} .stats{grid-template-columns:1fr 1fr} .stat:nth-child(2){border-right:0} .stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
+.skills,.sub-grid,.minis{grid-template-columns:1fr} .points{grid-template-columns:1fr}
+.p-head{grid-template-columns:1fr} .p-num{display:none} .p-links{justify-content:flex-start}
+.project,.suite{padding:24px} .nav-links{display:none}
+.shots .shot img{height:300px} .shots.wide .shot img{height:200px}
+}
+</style>
+</head>
+<body>
+<div class="glow"></div><div class="glow b"></div>
+<nav class="top"><div class="wrap">
+<a class="brand" href="#">Arslan<span>.</span></a>
+<div class="nav-links"><a href="#skills">Skills</a><a href="#work">Work</a><a href="#more">More</a><a href="#contact">Contact</a></div>
+<a class="btn ghost" href="images/Resume/Resume.pdf" target="_blank" rel="noopener">Résumé</a>
+</div></nav>
+<header class="wrap">
+<div class="hero">
+<div>
+<span class="eyebrow"><span class="dot"></span>iOS Developer · Swift &amp; SwiftUI</span>
+<h1>I build iOS apps that <span class="grad">ship and scale.</span></h1>
+<p class="lead">I’m <b style="color:var(--text)">Arslan Nadeem</b>, a native iOS engineer working in Swift, SwiftUI and UIKit — building healthcare, e-commerce, on-demand, payments and secure real-time messaging apps that are live on the App Store in Pakistan, Kuwait and the United States.</p>
+<div class="cta">
+<a class="btn primary" href="#work">View my work →</a>
+<a class="btn ghost" href="https://www.linkedin.com/in/arslan-nadeem-400907169/" target="_blank" rel="noopener">LinkedIn</a>
+<a class="btn ghost" href="images/Resume/Resume.pdf" target="_blank" rel="noopener">Download résumé</a>
+</div>
+</div>
+<div class="photo">
+<img src="images/assets/img.jpeg" alt="Arslan Nadeem">
+<div class="badge-float b">Swift · SwiftUI<small>Native iOS</small></div>
+<div class="badge-float a">10+ live apps<small>on the App Store</small></div>
+</div>
+</div>
+<div class="stats reveal">
+<div class="stat"><b>10+</b><span>Apps live on the App Store</span></div>
+<div class="stat"><b>3</b><span>Markets — PK, Kuwait, US</span></div>
+<div class="stat"><b>5</b><span>Payment gateways integrated</span></div>
+<div class="stat"><b>4</b><span>Healthcare apps shipped</span></div>
+</div>
+</header>
+<main class="wrap">
+<section id="skills">
+<div class="sec-head"><div><div class="kicker">// toolkit</div><h2>Core skills</h2></div><p>The stack I use to take apps from first screen to App Store release.</p></div>
+<div class="skills"><div class="skill-group reveal"><h4>Languages &amp; UI</h4><div><span class="chip lg">Swift</span><span class="chip lg">SwiftUI</span><span class="chip lg">UIKit</span><span class="chip lg">Objective-C</span><span class="chip lg">Combine</span></div></div><div class="skill-group reveal"><h4>Architecture</h4><div><span class="chip lg">MVVM</span><span class="chip lg">MVC</span><span class="chip lg">SOLID</span><span class="chip lg">Modular design</span><span class="chip lg">Offline-first</span></div></div><div class="skill-group reveal"><h4>Real-time &amp; Data</h4><div><span class="chip lg">Firebase</span><span class="chip lg">Socket.IO</span><span class="chip lg">Realm</span><span class="chip lg">Azure</span><span class="chip lg">Sendbird</span><span class="chip lg">OpenTok</span></div></div><div class="skill-group reveal"><h4>Device &amp; Media</h4><div><span class="chip lg">Core Bluetooth</span><span class="chip lg">HealthKit</span><span class="chip lg">AVFoundation</span><span class="chip lg">Google Maps</span><span class="chip lg">OpenAI</span></div></div><div class="skill-group reveal"><h4>Payments</h4><div><span class="chip lg">Stripe</span><span class="chip lg">Telr</span><span class="chip lg">Tabby</span><span class="chip lg">Knet</span><span class="chip lg">JazzCash</span><span class="chip lg">In-app purchases</span></div></div><div class="skill-group reveal"><h4>Delivery</h4><div><span class="chip lg">App Store releases</span><span class="chip lg">Agile</span><span class="chip lg">Jira</span><span class="chip lg">Team lead</span></div></div></div>
+</section>
+<section id="work">
+<div class="sec-head"><div><div class="kicker">// selected work</div><h2>Featured projects</h2></div><p>Production apps used by real customers. Tap any screenshot to enlarge.</p></div>
+<div class="quick"><a href="#p1">ChatDip Messenger</a><a href="#p2">CyberMart</a><a href="#p3">iHakeem</a><a href="#p4">Urban Mop</a><a href="#p5">The Doc App</a><a href="#p6">Stealth Messenger</a><a href="#p7">HSA Second Opinion</a><a href="#star">Star Academies</a></div>
+<article class="project reveal" id="p1">
+<div class="p-head">
+<div class="p-num">01</div>
+<div>
+<div class="p-meta"><span class="tag">Secure messaging</span><span class="co">ConvexTech Inc.</span></div>
+<h3>ChatDip Messenger</h3>
+<div class="status"><span class="dot"></span>Live on App Store &amp; Google Play · 4.1★</div>
+</div>
+<div class="p-links"><a class="store" href="https://apps.apple.com/us/app/chatdip-messenger/id1473726738" target="_blank" rel="noopener">App Store ↗</a></div>
+</div>
+<p class="summary">Free, ad-free encrypted messenger with disappearing content, Stories, short-video “Dips”, and voice &amp; video calling.</p>
+<ul class="points"><li>End-to-end encrypted text, photos, videos and voice notes</li><li>Tap-to-reveal private messages, 24-hour Stories and a short-video discovery feed</li><li>Voice/video calls with Picture-in-Picture, message scheduling, translation, 21 languages</li><li>Shipped a very broad feature set while keeping the app free and ad-free</li></ul>
+<div class="stack"><span class="chip">Swift</span><span class="chip">Firebase</span></div>
+<div class="shots wide"><button class="shot" data-src="images/ChatDip/chatdip1.png" aria-label="Open ChatDip Messenger screenshot 1"><img src="images/ChatDip/chatdip1.png" width="1568" height="723" alt="ChatDip Messenger screenshot 1" loading="lazy"></button><button class="shot" data-src="images/ChatDip/chatdip2.png" aria-label="Open ChatDip Messenger screenshot 2"><img src="images/ChatDip/chatdip2.png" width="1568" height="723" alt="ChatDip Messenger screenshot 2" loading="lazy"></button></div>
+</article>
+<article class="project reveal" id="p2">
+<div class="p-head">
+<div class="p-num">02</div>
+<div>
+<div class="p-meta"><span class="tag">E-commerce</span><span class="co">ConvexTech Inc.</span></div>
+<h3>CyberMart &amp; CyberMart PK</h3>
+<div class="status"><span class="dot"></span>Live on App Store · 2 storefronts</div>
+</div>
+<div class="p-links"><a class="store" href="https://apps.apple.com/us/app/cybermart/id1539314223" target="_blank" rel="noopener">App Store ↗</a> <a class="store" href="https://apps.apple.com/pk/app/cybermart-pk/id1665087919" target="_blank" rel="noopener">CyberMart PK ↗</a></div>
+</div>
+<p class="summary">Full marketplace app serving a global (English/Arabic) and a Pakistan-market storefront from one codebase.</p>
+<ul class="points"><li>Home feed, search, product detail, cart/checkout, order tracking and wallet</li><li>Social sign-in with Google, Facebook and Apple</li><li>Runs on iPhone, iPad, Apple Silicon Macs and Apple Vision</li><li>Two regional App Store listings maintained off one underlying app</li></ul>
+<div class="stack"><span class="chip">Swift</span><span class="chip">UIKit</span></div>
+<div class="shots wide"><button class="shot" data-src="images/CyberMart/cybermart1.png" aria-label="Open CyberMart &amp; CyberMart PK screenshot 1"><img src="images/CyberMart/cybermart1.png" width="1568" height="723" alt="CyberMart &amp; CyberMart PK screenshot 1" loading="lazy"></button><button class="shot" data-src="images/CyberMart/cybermart2.png" aria-label="Open CyberMart &amp; CyberMart PK screenshot 2"><img src="images/CyberMart/cybermart2.png" width="1568" height="723" alt="CyberMart &amp; CyberMart PK screenshot 2" loading="lazy"></button></div>
+</article>
+<article class="project reveal" id="p3">
+<div class="p-head">
+<div class="p-num">03</div>
+<div>
+<div class="p-meta"><span class="tag">Telehealth · Kuwait</span><span class="co">Xeven Solutions</span></div>
+<h3>iHakeem</h3>
+<div class="status"><span class="dot"></span>Live on App Store · Kuwait</div>
+</div>
+<div class="p-links"><a class="store" href="https://apps.apple.com/us/app/ihakeem/id1536719251" target="_blank" rel="noopener">App Store ↗</a></div>
+</div>
+<p class="summary">Healthcare network app with video consultations, Knet payments and pharmacy ordering — led and shipped into a new market.</p>
+<ul class="points"><li>Real-time doctor video consultations with OpenTok</li><li>Knet payments with saved receipts; nearby-pharmacy lookup and ordering</li><li>Built a custom Core Bluetooth bridge for a health device with no vendor SDK</li><li>Developed, led and launched live in Kuwait from zero</li></ul>
+<div class="stack"><span class="chip">Swift</span><span class="chip">MVVM</span><span class="chip">OpenTok</span><span class="chip">Core Bluetooth</span><span class="chip">HealthKit</span><span class="chip">Socket.IO</span><span class="chip">Realm</span><span class="chip">Azure</span><span class="chip">FCM</span></div>
+<div class="shots"><button class="shot" data-src="images/iHakeem/iHakeem1.png" aria-label="Open iHakeem screenshot 1"><img src="images/iHakeem/iHakeem1.png" width="460" height="996" alt="iHakeem screenshot 1" loading="lazy"></button><button class="shot" data-src="images/iHakeem/iHakeem2.png" aria-label="Open iHakeem screenshot 2"><img src="images/iHakeem/iHakeem2.png" width="460" height="996" alt="iHakeem screenshot 2" loading="lazy"></button><button class="shot" data-src="images/iHakeem/iHakeem3.png" aria-label="Open iHakeem screenshot 3"><img src="images/iHakeem/iHakeem3.png" width="460" height="996" alt="iHakeem screenshot 3" loading="lazy"></button><button class="shot" data-src="images/iHakeem/iHakeem4.png" aria-label="Open iHakeem screenshot 4"><img src="images/iHakeem/iHakeem4.png" width="460" height="996" alt="iHakeem screenshot 4" loading="lazy"></button></div>
+</article>
+<article class="project reveal" id="p4">
+<div class="p-head">
+<div class="p-num">04</div>
+<div>
+<div class="p-meta"><span class="tag">On-demand services</span></div>
+<h3>Urban Mop</h3>
+<div class="status"><span class="dot"></span>Live on App Store</div>
+</div>
+<div class="p-links"><a class="store" href="https://apps.apple.com/us/app/urbanmop/id6474144613" target="_blank" rel="noopener">App Store ↗</a></div>
+</div>
+<p class="summary">Book home services — cleaning, maids, AC maintenance, appliance repair — and pay any way you like.</p>
+<ul class="points"><li>Five payment methods (Telr, Tabby, Stripe, wallet, cash) behind one checkout flow</li><li>Service catalog architecture: new service types without touching booking logic</li><li>Select, schedule and pay in a single streamlined flow</li></ul>
+<div class="stack"><span class="chip">Swift</span><span class="chip">UIKit</span><span class="chip">MVC</span><span class="chip">Stripe</span><span class="chip">Telr</span><span class="chip">Tabby</span><span class="chip">Google Maps</span><span class="chip">Alamofire</span><span class="chip">Firebase</span></div>
+<div class="shots"><button class="shot" data-src="images/UrbanUser/1.1.png" aria-label="Open Urban Mop screenshot 1"><img src="images/UrbanUser/1.1.png" width="1125" height="2437" alt="Urban Mop screenshot 1" loading="lazy"></button><button class="shot" data-src="images/UrbanUser/1.2.png" aria-label="Open Urban Mop screenshot 2"><img src="images/UrbanUser/1.2.png" width="1125" height="2437" alt="Urban Mop screenshot 2" loading="lazy"></button><button class="shot" data-src="images/UrbanUser/1.3.png" aria-label="Open Urban Mop screenshot 3"><img src="images/UrbanUser/1.3.png" width="1125" height="2437" alt="Urban Mop screenshot 3" loading="lazy"></button><button class="shot" data-src="images/UrbanUser/1.4.png" aria-label="Open Urban Mop screenshot 4"><img src="images/UrbanUser/1.4.png" width="1125" height="2437" alt="Urban Mop screenshot 4" loading="lazy"></button><button class="shot" data-src="images/UrbanUser/1.5.png" aria-label="Open Urban Mop screenshot 5"><img src="images/UrbanUser/1.5.png" width="1125" height="3201" alt="Urban Mop screenshot 5" loading="lazy"></button><button class="shot" data-src="images/UrbanUser/1.6.png" aria-label="Open Urban Mop screenshot 6"><img src="images/UrbanUser/1.6.png" width="1125" height="2437" alt="Urban Mop screenshot 6" loading="lazy"></button></div>
+</article>
+<article class="project reveal" id="p5">
+<div class="p-head">
+<div class="p-num">05</div>
+<div>
+<div class="p-meta"><span class="tag">EMR · United States</span><span class="co">Xeven Solutions</span></div>
+<h3>The Doc App</h3>
+<div class="status"><span class="dot"></span>Live on App Store · US</div>
+</div>
+<div class="p-links"><a class="store" href="https://apps.apple.com/pk/app/the-doc-app/id1193483405" target="_blank" rel="noopener">App Store ↗</a></div>
+</div>
+<p class="summary">Electronic Medical Records app for patients: appointments, providers, payments and invoices.</p>
+<ul class="points"><li>Cross-device data sync with Azure cloud storage and real-time updates</li><li>Secure, compliant handling of patient data across video calls and messaging</li></ul>
+<div class="stack"><span class="chip">Swift</span><span class="chip">MVVM</span><span class="chip">Azure</span><span class="chip">Socket.IO</span><span class="chip">Realm</span><span class="chip">AVFoundation</span><span class="chip">FCM</span></div>
+<div class="shots"><button class="shot" data-src="images/DocApp/d1.png" aria-label="Open The Doc App screenshot 1"><img src="images/DocApp/d1.png" width="626" height="835" alt="The Doc App screenshot 1" loading="lazy"></button><button class="shot" data-src="images/DocApp/d2.png" aria-label="Open The Doc App screenshot 2"><img src="images/DocApp/d2.png" width="626" height="835" alt="The Doc App screenshot 2" loading="lazy"></button><button class="shot" data-src="images/DocApp/d3.png" aria-label="Open The Doc App screenshot 3"><img src="images/DocApp/d3.png" width="626" height="835" alt="The Doc App screenshot 3" loading="lazy"></button><button class="shot" data-src="images/DocApp/d4.png" aria-label="Open The Doc App screenshot 4"><img src="images/DocApp/d4.png" width="626" height="835" alt="The Doc App screenshot 4" loading="lazy"></button></div>
+</article>
+<article class="project reveal" id="p6">
+<div class="p-head">
+<div class="p-num">06</div>
+<div>
+<div class="p-meta"><span class="tag">Secure messaging</span><span class="co">Xeven Solutions</span></div>
+<h3>Stealth Messenger</h3>
+<div class="status"><span class="dot"></span>Live on App Store</div>
+</div>
+<div class="p-links"><a class="store" href="https://apps.apple.com/pk/app/safi-stealth-messenger/id1006457669" target="_blank" rel="noopener">App Store ↗</a></div>
+</div>
+<p class="summary">Privacy-first messenger built to resist phishing, smishing and ransomware — no phone or email needed.</p>
+<ul class="points"><li>Encrypted group chats, video calls and in-app purchases</li><li>Rebuilt for offline-first storage</li><li>Optimised fetching and rendering for very large message histories</li></ul>
+<div class="stack"><span class="chip">Swift</span><span class="chip">MVVM</span><span class="chip">Socket.IO</span><span class="chip">Realm</span><span class="chip">FCM</span><span class="chip">Kingfisher</span></div>
+<div class="shots"><button class="shot" data-src="images/stelth/st1.png" aria-label="Open Stealth Messenger screenshot 1"><img src="images/stelth/st1.png" width="460" height="996" alt="Stealth Messenger screenshot 1" loading="lazy"></button><button class="shot" data-src="images/stelth/st2.png" aria-label="Open Stealth Messenger screenshot 2"><img src="images/stelth/st2.png" width="460" height="996" alt="Stealth Messenger screenshot 2" loading="lazy"></button><button class="shot" data-src="images/stelth/st3.png" aria-label="Open Stealth Messenger screenshot 3"><img src="images/stelth/st3.png" width="460" height="996" alt="Stealth Messenger screenshot 3" loading="lazy"></button><button class="shot" data-src="images/stelth/st4.png" aria-label="Open Stealth Messenger screenshot 4"><img src="images/stelth/st4.png" width="460" height="996" alt="Stealth Messenger screenshot 4" loading="lazy"></button></div>
+</article>
+<article class="project reveal" id="p7">
+<div class="p-head">
+<div class="p-num">07</div>
+<div>
+<div class="p-meta"><span class="tag">Telehealth</span><span class="co">Ninja Technologies</span></div>
+<h3>HSA Second Opinion</h3>
+<div class="status"><span class="dot"></span>Live on App Store</div>
+</div>
+<div class="p-links"><a class="store" href="https://apps.apple.com/us/app/hsa-second-opinion/id6503679610" target="_blank" rel="noopener">App Store ↗</a></div>
+</div>
+<p class="summary">Connects patients with specialists for real-time second-opinion consultations.</p>
+<ul class="points"><li>Secure patient–doctor messaging via Sendbird</li><li>JazzCash payments with a low-friction checkout</li><li>Delivered by a small Agile team on tight deadlines</li></ul>
+<div class="stack"><span class="chip">SwiftUI</span><span class="chip">MVVM</span><span class="chip">Sendbird</span><span class="chip">JazzCash</span><span class="chip">FCM</span></div>
+<div class="shots"><button class="shot" data-src="images/HSA/HS1.png" aria-label="Open HSA Second Opinion screenshot 1"><img src="images/HSA/HS1.png" width="1242" height="2688" alt="HSA Second Opinion screenshot 1" loading="lazy"></button><button class="shot" data-src="images/HSA/HS2.png" aria-label="Open HSA Second Opinion screenshot 2"><img src="images/HSA/HS2.png" width="1242" height="2688" alt="HSA Second Opinion screenshot 2" loading="lazy"></button><button class="shot" data-src="images/HSA/HS3.png" aria-label="Open HSA Second Opinion screenshot 3"><img src="images/HSA/HS3.png" width="1242" height="2688" alt="HSA Second Opinion screenshot 3" loading="lazy"></button><button class="shot" data-src="images/HSA/HS5.png" aria-label="Open HSA Second Opinion screenshot 4"><img src="images/HSA/HS5.png" width="1242" height="2688" alt="HSA Second Opinion screenshot 4" loading="lazy"></button></div>
+</article>
+<div class="suite reveal" id="star">
+<div class="p-meta"><span class="tag">3 apps · one client</span><span class="co">Star Academies</span></div>
+<h3>Star Academies Suite</h3>
+<p>A student/parent booking app, a coaching app and a tournament-management admin app — spanning UIKit, SwiftUI and a legacy Objective-C codebase.</p>
+<div class="sub-grid">
+<div class="sub reveal">
+<div class="sub-head"><div><h4>Book With Star</h4><span class="muted">Student &amp; parent app</span></div>
+<a class="store" href="https://apps.apple.com/pk/app/book-with-star/id1629308220" target="_blank" rel="noopener">App Store ↗</a></div>
+<p>Schedules, lesson plans, attendance and academy news. Migrated a legacy UIKit codebase to SwiftUI screens in stages without regressions.</p>
+<div class="stack"><span class="chip">SwiftUI</span><span class="chip">Combine</span><span class="chip">Firebase</span></div>
+<div class="shots"><button class="shot" data-src="images/bws/bw1.png" aria-label="Open Book With Star screenshot 1"><img src="images/bws/bw1.png" width="420" height="916" alt="Book With Star screenshot 1" loading="lazy"></button><button class="shot" data-src="images/bws/bw2.png" aria-label="Open Book With Star screenshot 2"><img src="images/bws/bw2.png" width="432" height="934" alt="Book With Star screenshot 2" loading="lazy"></button><button class="shot" data-src="images/bws/bw3.png" aria-label="Open Book With Star screenshot 3"><img src="images/bws/bw3.png" width="436" height="926" alt="Book With Star screenshot 3" loading="lazy"></button></div>
+</div>
+<div class="sub reveal">
+<div class="sub-head"><div><h4>Star Academies Coaches</h4><span class="muted">Coaching app</span></div>
+<a class="store" href="https://apps.apple.com/pk/app/star-academies-coaches/id1540379452" target="_blank" rel="noopener">App Store ↗</a></div>
+<p>Workload and time management for coaches. Took over an Objective-C codebase and added live channels for real-time interaction.</p>
+<div class="stack"><span class="chip">Objective-C</span><span class="chip">Alamofire</span><span class="chip">Live Channels</span></div>
+<div class="shots"><button class="shot" data-src="images/coach/ch1.png" aria-label="Open Star Academies Coaches screenshot 1"><img src="images/coach/ch1.png" width="430" height="914" alt="Star Academies Coaches screenshot 1" loading="lazy"></button><button class="shot" data-src="images/coach/ch2.png" aria-label="Open Star Academies Coaches screenshot 2"><img src="images/coach/ch2.png" width="424" height="920" alt="Star Academies Coaches screenshot 2" loading="lazy"></button><button class="shot" data-src="images/coach/ch3.png" aria-label="Open Star Academies Coaches screenshot 3"><img src="images/coach/ch3.png" width="424" height="910" alt="Star Academies Coaches screenshot 3" loading="lazy"></button><button class="shot" data-src="images/coach/ch4.png" aria-label="Open Star Academies Coaches screenshot 4"><img src="images/coach/ch4.png" width="414" height="918" alt="Star Academies Coaches screenshot 4" loading="lazy"></button></div>
+</div>
+<div class="sub reveal">
+<div class="sub-head"><div><h4>Book with Star Admin</h4><span class="muted">Tournament management</span></div>
+<a class="store" href="https://apps.apple.com/pk/app/book-with-star-admin/id6451918028" target="_blank" rel="noopener">App Store ↗</a></div>
+<p>Tournaments for players, managers and referees with live updates. Shipped in 3 months, with runtime-generated table columns and rows.</p>
+<div class="stack"><span class="chip">SwiftUI</span><span class="chip">Combine</span><span class="chip">Lottie</span><span class="chip">Firebase</span></div>
+<div class="shots"><button class="shot" data-src="images/BwsAdmin/Bws1.png" aria-label="Open Book with Star Admin screenshot 1"><img src="images/BwsAdmin/Bws1.png" width="1290" height="2796" alt="Book with Star Admin screenshot 1" loading="lazy"></button><button class="shot" data-src="images/BwsAdmin/bws2.png" aria-label="Open Book with Star Admin screenshot 2"><img src="images/BwsAdmin/bws2.png" width="1290" height="2796" alt="Book with Star Admin screenshot 2" loading="lazy"></button><button class="shot" data-src="images/BwsAdmin/bws3.png" aria-label="Open Book with Star Admin screenshot 3"><img src="images/BwsAdmin/bws3.png" width="1290" height="2796" alt="Book with Star Admin screenshot 3" loading="lazy"></button><button class="shot" data-src="images/BwsAdmin/bws4.png" aria-label="Open Book with Star Admin screenshot 4"><img src="images/BwsAdmin/bws4.png" width="1290" height="2796" alt="Book with Star Admin screenshot 4" loading="lazy"></button></div>
+</div></div>
+</div>
+</section>
+<section id="more">
+<div class="sec-head"><div><div class="kicker">// range</div><h2>More work</h2></div><p>Smaller and internal-facing apps across security, mobility, AI and telehealth.</p></div>
+<div class="minis">
+<div class="mini reveal">
+<button class="mini-img shot" data-src="images/TGFSupervisor/tgfsupervisor1.png" aria-label="Open TGF Supervisor screenshot"><img src="images/TGFSupervisor/tgfsupervisor1.png" width="1568" height="723" alt="TGF Supervisor" loading="lazy"></button>
+<div class="mini-body"><h4><a href="https://apps.apple.com/us/app/tgf-supervisor/id6471923359" target="_blank" rel="noopener">TGF Supervisor ↗</a></h4><span class="muted">Security Watch Platform · Tactical Guard Force</span><p>Patrol supervisor app: device-based clock in/out with mileage logging, inventory for rentable and saleable products, and live location tracking for admins.</p><div class="stack"><span class="chip">Swift</span></div></div>
+</div>
+<div class="mini reveal">
+<button class="mini-img shot" data-src="images/Caby/1.1.png" aria-label="Open Cabby screenshot"><img src="images/Caby/1.1.png" width="1125" height="2436" alt="Cabby" loading="lazy"></button>
+<div class="mini-body"><h4>Cabby</h4><span class="muted">Ride-hailing driver app</span><p>Driver dashboard with earnings, trip history and ride requests; Google Maps navigation and real-time trip tracking over Firebase + Socket.IO.</p><div class="stack"><span class="chip">UIKit</span><span class="chip">Google Maps</span><span class="chip">Socket.IO</span><span class="chip">Firebase</span></div></div>
+</div>
+<div class="mini reveal">
+<button class="mini-img shot" data-src="images/MedicalAi/md1.png" aria-label="Open MedicalAI screenshot"><img src="images/MedicalAi/md1.png" width="1179" height="2556" alt="MedicalAI" loading="lazy"></button>
+<div class="mini-body"><h4>MedicalAI</h4><span class="muted">Health companion chatbot</span><p>OpenAI-powered health chatbot in SwiftUI — built and shipped in 15 days against a 2-month deadline.</p><div class="stack"><span class="chip">SwiftUI</span><span class="chip">OpenAI</span><span class="chip">Combine</span></div></div>
+</div>
+<div class="mini reveal">
+<button class="mini-img shot" data-src="images/FamilyDoc/fm1.png" aria-label="Open Intely Health screenshot"><img src="images/FamilyDoc/fm1.png" width="645" height="936" alt="Intely Health" loading="lazy"></button>
+<div class="mini-body"><h4>Intely Health</h4><span class="muted">Telehealth avatar visualization</span><p>Patients mark pain points on a 3D avatar during live calls; marked joints are extracted server-side. Led a small cross-functional team.</p><div class="stack"><span class="chip">Swift</span><span class="chip">MVVM</span><span class="chip">OpenTok</span></div></div>
+</div></div>
+</section>
+<div class="contact reveal" id="contact">
+<div class="kicker">// let’s talk</div>
+<h2>Have an iOS app to build?</h2>
+<p>Whether it’s a new product or an app that needs to scale, reach out — I’d love to hear about it.</p>
+<div class="cta">
+<a class="btn primary" href="https://www.linkedin.com/in/arslan-nadeem-400907169/" target="_blank" rel="noopener">Message me on LinkedIn</a>
+<a class="btn ghost" href="tel:+923126282028">+92 312 6282028</a>
+<a class="btn ghost" href="images/Resume/Resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a>
+</div>
+</div>
+</main>
+<footer>© <span id="y"></span> Arslan Nadeem · iOS Developer</footer>
+<div class="lb" id="lb" role="dialog" aria-label="Screenshot preview"><img alt=""></div>
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+const nav=document.querySelector('nav.top');addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>10),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.08});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const lb=document.getElementById('lb'),li=lb.querySelector('img');
+document.querySelectorAll('.shot').forEach(b=>b.addEventListener('click',()=>{li.src=b.dataset.src;li.alt=b.querySelector('img').alt;lb.classList.add('on')}));
+lb.addEventListener('click',()=>lb.classList.remove('on'));addEventListener('keydown',k=>{if(k.key==='Escape')lb.classList.remove('on')});
+</script>
+</body>
+</html>
